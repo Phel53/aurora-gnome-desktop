@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Fixed Desktop Terminal Widget
+Exec=systemctl --user start terminal-widget.service
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,326 @@
+/* ==========================================================================
+   Aurora Glass Bar & Music Pill — GNOME Shell 51
+   Transparent, pill-free top bar items (no surrounding circles/borders/fills).
+   Popover accents remain managed by ThemeManager (aurora-dynamic-*.css).
+   ========================================================================== */
+
+/* --- Transparent Top Bar --- */
+#panel.aurora-panel {
+    background-color: transparent !important;
+    background-gradient-direction: none;
+    box-shadow: none !important;
+    border: none !important;
+    height: 36px;
+    padding: 4px 10px 0 10px;
+}
+
+#panel.aurora-panel:overview,
+#panel.aurora-panel.unlock-screen,
+#panel.aurora-panel.login-screen {
+    background-color: transparent !important;
+}
+
+/* --- Transparent Top Bar Items (No circles, no backgrounds, no borders) --- */
+#panel.aurora-panel .panel-button,
+#panel.aurora-panel .panel-button:hover,
+#panel.aurora-panel .panel-button:focus,
+#panel.aurora-panel .panel-button:active,
+#panel.aurora-panel .panel-button:checked,
+#panel.aurora-panel .panel-button:active:hover,
+#panel.aurora-panel .panel-button:focus:hover,
+#panel.aurora-panel .panel-button:checked:hover {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0;
+}
+
+#panel.aurora-panel .panel-button {
+    color: rgba(244, 248, 252, 0.94);
+    margin: 2px 4px;
+    padding: 0 10px;
+    transition-duration: 180ms;
+}
+
+#panel.aurora-panel .panel-button:hover,
+#panel.aurora-panel .panel-button:focus,
+#panel.aurora-panel .panel-button:active,
+#panel.aurora-panel .panel-button:checked {
+    color: #ffffff;
+}
+
+/* Workspace dots */
+#panel.aurora-panel .panel-button#panelActivities .workspace-dot {
+    background-color: rgba(244, 248, 252, 0.78);
+    transition-duration: 180ms;
+}
+
+#panel.aurora-panel .panel-button#panelActivities:hover .workspace-dot {
+    background-color: #ffffff;
+}
+
+/* Clock display — completely transparent, no surrounding pill or border */
+#panel.aurora-panel .panel-button.clock-display,
+#panel.aurora-panel .panel-button.clock-display:hover,
+#panel.aurora-panel .panel-button.clock-display:focus,
+#panel.aurora-panel .panel-button.clock-display:active,
+#panel.aurora-panel .panel-button.clock-display:checked,
+#panel.aurora-panel .panel-button.clock-display:active:hover,
+#panel.aurora-panel .panel-button.clock-display:focus:hover,
+#panel.aurora-panel .panel-button.clock-display:checked:hover {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 12px;
+}
+
+#panel.aurora-panel .panel-button.clock-display .clock,
+#panel.aurora-panel .panel-button.clock-display:hover .clock,
+#panel.aurora-panel .panel-button.clock-display:focus .clock,
+#panel.aurora-panel .panel-button.clock-display:active .clock,
+#panel.aurora-panel .panel-button.clock-display:checked .clock,
+#panel.aurora-panel .panel-button.clock-display:active .clock:hover,
+#panel.aurora-panel .panel-button.clock-display:focus .clock:hover,
+#panel.aurora-panel .panel-button.clock-display:checked .clock:hover {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 2px;
+}
+
+/* ==========================================================================
+   Transparent Compact Music Controller (No surrounding circle/pill)
+   ========================================================================== */
+
+#panel.aurora-panel .panel-button.aurora-music-indicator,
+#panel.aurora-panel .panel-button.aurora-music-indicator:hover,
+#panel.aurora-panel .panel-button.aurora-music-indicator:focus,
+#panel.aurora-panel .panel-button.aurora-music-indicator:active,
+#panel.aurora-panel .panel-button.aurora-music-indicator:checked {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 4px !important;
+}
+
+.aurora-music-pill,
+.aurora-music-pill:hover,
+.aurora-music-pill.aurora-playing,
+.aurora-music-pill.aurora-playing:hover,
+.aurora-music-pill.aurora-paused,
+.aurora-music-pill.aurora-paused:hover {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0;
+    padding: 2px 6px 2px 10px;
+    margin: 1px 0;
+    spacing: 4px;
+    transition-duration: 180ms;
+}
+
+.aurora-track-button,
+.aurora-track-button:hover,
+.aurora-track-button:focus,
+.aurora-track-button:active {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 1px 6px;
+    transition-duration: 150ms;
+}
+
+.aurora-track-label {
+    font-size: 0.92em;
+    font-weight: 600;
+    color: rgba(246, 250, 255, 0.96);
+    max-width: 190px;
+}
+
+.aurora-pill-divider {
+    width: 1px;
+    height: 14px;
+    margin: 0 2px;
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+/* Direct 1-click Prev / Play / Next buttons — transparent, no circles */
+.aurora-controls-box {
+    spacing: 2px;
+}
+
+.aurora-ctrl-btn,
+.aurora-ctrl-btn:hover,
+.aurora-ctrl-btn:focus,
+.aurora-ctrl-btn:active,
+.aurora-play-btn,
+.aurora-play-btn:hover,
+.aurora-play-btn:focus,
+.aurora-play-btn:active {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.aurora-ctrl-btn {
+    width: 24px;
+    height: 24px;
+    color: rgba(236, 244, 250, 0.90);
+    transition-duration: 140ms;
+}
+
+.aurora-ctrl-btn:hover,
+.aurora-ctrl-btn:active,
+.aurora-play-btn:hover,
+.aurora-play-btn:active {
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   Music Pill Popover Card
+   ========================================================================== */
+
+.aurora-popover-item {
+    padding: 8px 10px;
+}
+
+.aurora-card-root {
+    min-width: 290px;
+    max-width: 320px;
+    spacing: 12px;
+}
+
+.aurora-card-header {
+    spacing: 8px;
+}
+
+.aurora-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background-color: rgba(160, 174, 186, 0.55);
+}
+
+.aurora-player-badge {
+    font-size: 0.85em;
+    font-weight: 600;
+    color: rgba(210, 224, 234, 0.85);
+}
+
+.aurora-open-app-btn {
+    font-size: 0.82em;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: rgba(240, 248, 252, 0.92);
+    transition-duration: 150ms;
+}
+
+.aurora-card-meta {
+    spacing: 4px;
+}
+
+.aurora-card-title {
+    font-size: 1.08em;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.aurora-card-artist {
+    font-size: 0.92em;
+}
+
+.aurora-card-album {
+    font-size: 0.82em;
+    color: rgba(196, 208, 218, 0.72);
+}
+
+.aurora-card-controls {
+    spacing: 14px;
+    padding-top: 2px;
+}
+
+.aurora-card-ctrl-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #f4f8fc;
+    transition-duration: 150ms;
+}
+
+.aurora-card-play-btn {
+    width: 42px;
+    height: 42px;
+}
+
+.aurora-switcher-box {
+    spacing: 6px;
+    padding-top: 6px;
+    border-top-width: 1px;
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.aurora-switcher-pill {
+    font-size: 0.80em;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(210, 224, 234, 0.80);
+    transition-duration: 150ms;
+}
+
+.aurora-switcher-pill:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+.aurora-switcher-active {
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   Translucent Dark-Glass Notification Center, Calendar & Popovers (Geometry)
+   ========================================================================== */
+
+.popup-menu-content,
+.candidate-popup-content {
+    border-radius: 22px !important;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.68) !important;
+}
+
+.datemenu-popover {
+    border-radius: 24px !important;
+}
+
+.message-list {
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Notification & Media cards inside the notification center */
+.message,
+.events-button,
+.world-clocks-button,
+.weather-button,
+.datemenu-today-button,
+.calendar {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-radius: 16px !important;
+    box-shadow: none !important;
+    transition-duration: 160ms;
+}
+
+.calendar .calendar-day.calendar-today {
+    font-weight: 800;
+}
+
+/* Quick Settings translucency harmony */
+.quick-toggle,
+.quick-toggle-menu {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}

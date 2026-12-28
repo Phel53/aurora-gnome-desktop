@@ -1,0 +1,30 @@
+{
+  "name": "spotify",
+  "base": "dark",
+  "paintScreen": false,
+  "colors": {
+    "fg": "#f0f7fa",
+    "accent": "#2dd4bf",
+    "border": "#1f6b64",
+    "cursor": "#2dd4bf",
+    "userFg": "#2dd4bf",
+    "agentFg": "#5eead4",
+    "mutedFg": "#7aa5a0",
+    "subtleFg": "#527873",
+    "link": "#7ef0e4",
+    "selection": "#14343a",
+    "hoverBg": "#0c161c",
+    "searchBg": "#1c4a52",
+    "searchFocusBg": "#286975",
+    "diffGutter": "#527873",
+    "success": "#5eead4",
+    "warning": "#2dd4c5"
+  },
+  "code": {
+    "comment": "#527873",
+    "keyword": "#2dd4bf",
+    "string": "#2dc2d4",
+    "number": "#2dd4c5",
+    "function": "#7ef0e4"
+  }
+}

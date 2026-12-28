@@ -1,0 +1,23 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated runtime files
+*.tmp
+*.log
+
+# Large local media (keep assets/ screenshots/GIFs, ignore raw desktop videos)
+*.mp4
+*.mkv
+*.avi
+*.mov

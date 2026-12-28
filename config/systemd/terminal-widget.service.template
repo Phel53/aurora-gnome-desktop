@@ -1,0 +1,15 @@
+[Unit]
+Description=Persistent Bottom-Left Desktop Terminal Widget
+After=graphical-session.target gnome-session.target
+PartOf=graphical-session.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=__HOME__/.scripts/terminal_widget.sh
+Restart=always
+RestartSec=1
+KillMode=control-group
+
+[Install]
+WantedBy=graphical-session.target

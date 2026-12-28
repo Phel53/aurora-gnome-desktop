@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Spotify
+GenericName=Music Player
+Exec=__SPOTIFY_EXEC__
+Terminal=false
+StartupWMClass=spotify
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true

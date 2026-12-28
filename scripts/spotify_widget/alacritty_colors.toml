@@ -1,0 +1,30 @@
+[general]
+live_config_reload = true
+
+[colors.primary]
+background = "#000000"
+foreground = "#2dd4bf"
+
+[colors.cursor]
+text = "#000000"
+cursor = "#2dd4bf"
+
+[colors.normal]
+black = "#101010"
+red = "#2dd496"
+green = "#2dc2d4"
+yellow = "#2dd4c5"
+blue = "#2dd4bf"
+magenta = "#2dd4a2"
+cyan = "#2dc9d4"
+white = "#d4f5f0"
+
+[colors.bright]
+black = "#4a6e69"
+red = "#2dd496"
+green = "#2dc2d4"
+yellow = "#2dd4c5"
+blue = "#2dd4bf"
+magenta = "#2dd4a2"
+cyan = "#2dc9d4"
+white = "#ffffff"

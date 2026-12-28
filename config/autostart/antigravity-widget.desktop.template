@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Antigravity Terminal Widget
+Exec=systemctl --user start antigravity-widget.service
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Spotify Lyrics Widget
+Exec=python3 __HOME__/.scripts/spotify_widget/widget.py
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
